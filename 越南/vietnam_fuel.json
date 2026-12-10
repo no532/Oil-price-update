@@ -1,41 +1,41 @@
 {
-  "update_time": "2026-12-10 12:30:13",
+  "update_time": "2026-12-10 19:27:57",
   "date": "2026/12/10",
   "prices": {
     "E10RON95_M5": {
-      "Z1": 20880,
-      "Z2": 21290,
-      "Avg": 21085.0
+      "Z1": 21030,
+      "Z2": 21450,
+      "Avg": 21240.0
     },
     "E10RON95_M3": {
-      "Z1": 18580,
-      "Z2": 18950,
-      "Avg": 18765.0
+      "Z1": 18730,
+      "Z2": 19100,
+      "Avg": 18915.0
     },
     "DO001S_M5": {
-      "Z1": 26880,
-      "Z2": 27410,
-      "Avg": 27145.0
+      "Z1": 25900,
+      "Z2": 26410,
+      "Avg": 26155.0
     },
     "DO005S_M2": {
-      "Z1": 24780,
-      "Z2": 25270,
-      "Avg": 25025.0
+      "Z1": 23800,
+      "Z2": 24270,
+      "Avg": 24035.0
     },
     "Kero2K": {
-      "Z1": 24300,
-      "Z2": 24780,
-      "Avg": 24540.0
+      "Z1": 23440,
+      "Z2": 23900,
+      "Avg": 23670.0
     }
   },
   "changes": {
     "E10RON95_M5": {
-      "prev": -0.82,
+      "prev": 0.74,
       "year_start": null,
       "last_year": null
     },
     "E10RON95_M3": {
-      "prev": -2.47,
+      "prev": 0.8,
       "year_start": null,
       "last_year": null
     },
@@ -45,22 +45,22 @@
       "last_year": null
     },
     "DO001S_M5": {
-      "prev": -0.68,
+      "prev": -3.65,
       "year_start": null,
       "last_year": null
     },
     "DO005S_M2": {
-      "prev": -0.71,
+      "prev": -3.96,
       "year_start": null,
       "last_year": null
     },
     "Kero2K": {
-      "prev": 0.04,
+      "prev": -3.55,
       "year_start": null,
       "last_year": null
     },
     "__AVERAGE__": {
-      "prev": -0.85,
+      "prev": -2.18,
       "year_start": null,
       "last_year": null
     }
