@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-15 05:57:24",
-  "date": "2026/12/14",
+  "update_time": "2026-12-15 18:33:13",
+  "date": "2026/12/15",
   "diesel": {
     "埃索": {
       "retail": 37.03,
@@ -39,7 +39,7 @@
     "中國石油": {
       "prev": -0.92,
       "year_start": 36.72,
-      "last_year": 35.58
+      "last_year": 36.72
     },
     "蜆殼": {
       "prev": -0.91,
@@ -59,7 +59,7 @@
     "__AVERAGE__": {
       "prev": -0.56,
       "year_start": 28.27,
-      "last_year": 28.06
+      "last_year": 28.27
     },
     "__RETAIL__": {
       "中石化": {
@@ -70,7 +70,7 @@
       "中國石油": {
         "prev": -0.8,
         "year_start": 30.76,
-        "last_year": 29.84
+        "last_year": 30.76
       },
       "蜆殼": {
         "prev": -0.8,
@@ -90,7 +90,7 @@
       "__AVERAGE__": {
         "prev": -0.48,
         "year_start": 30.76,
-        "last_year": 30.57
+        "last_year": 30.76
       }
     }
   },
