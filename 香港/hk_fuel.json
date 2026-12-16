@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-15 19:55:23",
-  "date": "2026/12/15",
+  "update_time": "2026-12-16 13:47:32",
+  "date": "2026/12/16",
   "diesel": {
     "埃索": {
-      "retail": 37.03,
-      "after_discount": 24.03,
+      "retail": 36.68,
+      "after_discount": 23.68,
       "discount": 13.0
     },
     "中國石油": {
@@ -18,8 +18,8 @@
       "discount": 4.5
     },
     "中石化": {
-      "retail": 37.03,
-      "after_discount": 35.03,
+      "retail": 36.68,
+      "after_discount": 34.68,
       "discount": 2.0
     },
     "加德士": {
@@ -28,13 +28,13 @@
       "discount": 2.0
     }
   },
-  "avg_today": 31.81,
-  "avg_today_retail": 37.03,
+  "avg_today": 31.67,
+  "avg_today_retail": 36.89,
   "changes": {
     "中石化": {
-      "prev": -0.85,
-      "year_start": 33.09,
-      "last_year": 33.09
+      "prev": -1.0,
+      "year_start": 31.76,
+      "last_year": 31.76
     },
     "中國石油": {
       "prev": -0.92,
@@ -47,9 +47,9 @@
       "last_year": 36.57
     },
     "埃索": {
-      "prev": -1.23,
-      "year_start": 0.88,
-      "last_year": 0.88
+      "prev": -1.46,
+      "year_start": -0.59,
+      "last_year": -0.59
     },
     "加德士": {
       "prev": -0.85,
@@ -57,15 +57,15 @@
       "last_year": 33.09
     },
     "__AVERAGE__": {
-      "prev": -0.56,
-      "year_start": 28.27,
-      "last_year": 28.27
+      "prev": -0.44,
+      "year_start": 27.7,
+      "last_year": 27.7
     },
     "__RETAIL__": {
       "中石化": {
-        "prev": -0.8,
-        "year_start": 30.76,
-        "last_year": 30.76
+        "prev": -0.95,
+        "year_start": 29.52,
+        "last_year": 29.52
       },
       "中國石油": {
         "prev": -0.8,
@@ -78,9 +78,9 @@
         "last_year": 30.76
       },
       "埃索": {
-        "prev": -0.8,
-        "year_start": 30.76,
-        "last_year": 30.76
+        "prev": -0.95,
+        "year_start": 29.52,
+        "last_year": 29.52
       },
       "加德士": {
         "prev": -0.8,
@@ -88,9 +88,9 @@
         "last_year": 30.76
       },
       "__AVERAGE__": {
-        "prev": -0.48,
-        "year_start": 30.76,
-        "last_year": 30.76
+        "prev": -0.38,
+        "year_start": 30.26,
+        "last_year": 30.26
       }
     }
   },
@@ -107,13 +107,13 @@
       "中國石油": 36.52,
       "加德士": 36.52,
       "埃索": 36.52,
-      "蜆殼": 36.52
+      "蜆殼": 34.72
     },
     "柴油": {
-      "中石化": 37.03,
+      "中石化": 36.68,
       "中國石油": 37.03,
       "加德士": 37.03,
-      "埃索": 37.03,
+      "埃索": 36.68,
       "蜆殼": 37.03
     }
   }
