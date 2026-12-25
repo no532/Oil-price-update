@@ -16585,8 +16585,8 @@
     }
   ],
   "_meta": {
-    "next_adjust": "2026-12-24",
-    "days_left": 0,
-    "today": "2026-12-24"
+    "next_adjust": null,
+    "days_left": null,
+    "today": "2026-12-25"
   }
 }
